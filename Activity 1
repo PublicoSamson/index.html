@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>FLOWER SHOP</title>
+</head>
+<body style="background-color: wheat;">
+
+<h1>1.CARDINAL FLOWER</h1>
+<p>Cardinal flower is a brilliant scarlet-colored native wildflower that grows in marshes, stream banks and low woods. Its extremely showy blossoms can be recognized at considerable distance.</p>
+<img src="https://www.thespruce.com/thmb/iqw66eMFhVVXTG-9Nu2MDXCM-w4=/4452x2968/filters:no_upscale():max_bytes(150000):strip_icc()/growing-cardinal-flowers-5093922-02-8a7175a31ace4215906de2a91a3f6dfe.jpg" height="200" width="200"> 
+<h2>PRICE</h2>
+   <ul>
+<li>P1,200</li> <ol>SMALL</ol>
+<li>P1,400</li> <ol>MEDIUM</ol>
+<li>P1,500</li> <ol>LARGE</ol>
+</ol>
+   </ul>
+   
+<h1>2.SUNFLOWER</h1>
+<P>The common sunflower (Helianthus annuus) is a species of large annual forb of the daisy family Asteraceae. The common sunflower is harvested for its edible oily seeds, which are often eaten as a snack food.</P>
+<img src="https://cdn.britannica.com/35/95435-050-A8133D77/Sunflower.jpg" height="200" width="200"> 
+<h2>PRICE</h2>   
+,<ul>
+<li>P2,200</li> <ol>SMALL</ol>
+<li>P2,500</li> <ol>MEDIUM</ol>
+<li>P2,800</li> <ol>LARGE</ol>   
+</ul>
+
+<h1>3.CARNATION FLOWER </h1>
+<p>The green carnation, above all else, is a symbol of gay pride. To this day, you’re likely to see the green carnation worn on lapels or adorning tables at gay pride events.</p>
+<img src="https://tse1.mm.bing.net/th/id/OIP.yLj0uCfzyxs-PTvVnBnn4wHaGe?pid=Api&P=0&h=220" height="200" width="200">
+<h2>PRICE</h2>
+<ul>
+<li>P3,200</li> <ol>SMALL</ol>
+<lI>P3,500</lI> <ol>MEDIUM</ol>
+<li>P3,600</li> <ol>LARGE</ol>
+</ul>
+
+<h1>4.TULIPS</h1>
+<p>Tulips are spring-blooming perennial herbaceous bulbiferous geophytes in the Tulipa genus. Their flowers are usually large, showy, and brightly coloured, generally red, orange, pink, yellow, or white.</p>
+<img src="https://www.thespruce.com/thmb/S9mu0T9HfE1_DNnL7yderiiWwj0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/tulips-planting-and-growing-tulips-1402137-06-5c18a69c82114b16bc8eb3baf69935e3.jpg" height="200" width="200">
+ <h2>PRICE</h2>   
+<ul>
+<li>P4,300</li> <ol>SMALL</ol>
+<lI>P4,700</lI> <ol>MEDIUM</ol>
+<li>P4,800</li> <ol>LARGE</ol>
+</ul>
+</body>
+
+
+
+
